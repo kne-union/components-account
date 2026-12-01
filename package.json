@@ -78,5 +78,9 @@
     "prettier": "^2.8.8",
     "react-router-dom": "^6.30.6",
     "sass": "1.75.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kne-union/components-account.git"
   }
 }
