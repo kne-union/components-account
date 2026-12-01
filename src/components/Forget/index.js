@@ -10,7 +10,7 @@ import importMessages, { moduleName } from '../../locale';
 
 const Forget = createWithRemoteLoader({
   modules: ['component-core:FormInfo@formModule', 'components-core:Intl@useIntl', 'components-core:Icon']
-})(({ remoteModules, onSubmit, baseUrl: baseUrlProp, render }) => {
+})(({ remoteModules, onSubmit, baseUrl: baseUrlProp, render = components => components }) => {
   const [formModule, useIntl, Icon] = remoteModules;
   const { Form, Input, SubmitButton } = formModule;
   const baseUrl = useBaseUrl(baseUrlProp);
@@ -89,10 +89,6 @@ const Forget = createWithRemoteLoader({
     formInner: formInnerComponent
   });
 });
-
-Forget.defaultProps = {
-  render: components => components
-};
 
 export default createWithRemoteLoader({
   modules: ['components-core:Intl@IntlProvider']

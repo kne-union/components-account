@@ -11,7 +11,7 @@ import OperationLog from './Basic/OperationLog';
 
 const TenantSetting = createWithRemoteLoader({
   modules: ['components-core:Menu']
-})(({ remoteModules, baseUrl, getMenuList }) => {
+})(({ remoteModules, baseUrl = '', getMenuList = list => list }) => {
   const [Menu] = remoteModules;
   const menu = (
     <Menu
@@ -92,10 +92,5 @@ const TenantSetting = createWithRemoteLoader({
     </Routes>
   );
 });
-
-TenantSetting.defaultProps = {
-  getMenuList: list => list,
-  baseUrl: ''
-};
 
 export default TenantSetting;

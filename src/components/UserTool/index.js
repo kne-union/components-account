@@ -42,7 +42,7 @@ const TenantList = createWithRemoteLoader({
 
 const UserTool = createWithRemoteLoader({
   modules: ['components-core:Image', 'components-core:Icon', 'components-core:Global@usePreset', 'components-core:Modal@useModal', 'components-core:Global@useGlobalContext']
-})(({ remoteModules, avatar, name, email, tenant, orgName, storeKeys, domain }) => {
+})(({ remoteModules, avatar, name, email, tenant, orgName, storeKeys = { token: 'X-User-Token' }, domain }) => {
   const [Image, Icon, usePreset, useModal, useGlobalContext] = remoteModules;
   const { ajax, apis } = usePreset();
   const modal = useModal();
@@ -142,11 +142,5 @@ const UserTool = createWithRemoteLoader({
     </Popover>
   );
 });
-
-UserTool.defaultProps = {
-  storeKeys: {
-    token: 'X-User-Token'
-  }
-};
 
 export default UserTool;

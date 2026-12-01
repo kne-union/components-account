@@ -7,7 +7,7 @@ import User from './User';
 import Permission from './Permission';
 import OperationLog from './OperationLog';
 
-export const InitAdmin = ({ baseUrl, ...props }) => {
+export const InitAdmin = ({ baseUrl = '/admin', ...props }) => {
   return (
     <Provider value={{ baseUrl, ...props }}>
       <InitAdminPage />
@@ -15,11 +15,7 @@ export const InitAdmin = ({ baseUrl, ...props }) => {
   );
 };
 
-InitAdmin.defaultProps = {
-  baseUrl: '/admin'
-};
-
-const Admin = ({ baseUrl, ...props }) => {
+const Admin = ({ baseUrl = '/admin', ...props }) => {
   return (
     <Provider value={{ baseUrl, ...props }}>
       <Routes>
@@ -32,10 +28,6 @@ const Admin = ({ baseUrl, ...props }) => {
       </Routes>
     </Provider>
   );
-};
-
-Admin.defaultProps = {
-  baseUrl: '/admin'
 };
 
 export default Admin;

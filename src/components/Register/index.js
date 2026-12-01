@@ -13,7 +13,7 @@ import { useBaseUrl } from '../../common/context';
 
 const Register = createWithRemoteLoader({
   modules: ['FormInfo@formModule', 'components-core:Intl@useIntl', 'components-core:Icon']
-})(({ remoteModules, baseUrl: baseUrlProp, type, sendVerificationCode, validateCode, accountIsExists, onSubmit, className, render }) => {
+})(({ remoteModules, baseUrl: baseUrlProp, type, sendVerificationCode, validateCode, accountIsExists, onSubmit, className, render = components => components }) => {
   const [formModule, useIntl, Icon] = remoteModules;
   const { Form, Input, SubmitButton, PhoneNumber } = formModule;
   const { formatMessage } = useIntl({ moduleName });
@@ -119,10 +119,6 @@ const Register = createWithRemoteLoader({
     </div>
   );
 });
-
-Register.defaultProps = {
-  render: components => components
-};
 
 export default createWithRemoteLoader({
   modules: ['components-core:Intl@IntlProvider']
