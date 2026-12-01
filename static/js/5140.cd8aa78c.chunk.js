@@ -1,0 +1,3 @@
+/*! For license information please see 5140.cd8aa78c.chunk.js.LICENSE.txt */
+"use strict";(Array.isArray(globalThis.webpackChunk_components_account_0_3_0)?globalThis.webpackChunk_components_account_0_3_0:globalThis.webpackChunk_components_account_0_3_0=[]).push([[5140],{78054(e,o){var n=Symbol.for("react.transitional.element"),r=Symbol.for("react.fragment");function a(e,o,r){var a=null;if(void 0!==r&&(a=""+r),void 0!==o.key&&(a=""+o.key),"key"in o)for(var t in r={},o)"key"!==t&&(r[t]=o[t]);else r=o;return o=r.ref,{$$typeof:n,type:e,key:a,ref:void 0!==o?o:null,props:r}}o.Fragment=r,o.jsx=a,o.jsxs=a},35140(e,o,n){e.exports=n(78054)}}]);
+//# sourceMappingURL=5140.cd8aa78c.chunk.js.map

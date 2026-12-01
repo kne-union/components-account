@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunk_components_account_0_3_0)?globalThis.webpackChunk_components_account_0_3_0:globalThis.webpackChunk_components_account_0_3_0=[]).push([[3076],{33076(o,c,e){e.r(c);var n=e(13050),t=e(58775);const a=(0,n.createWithRemoteLoader)({modules:["components-account:Account"]})(({remoteModules:o,...c})=>{const[e]=o;return(0,t.jsx)(e,{...c})});e.d(c,["default",0,a])}}]);
+//# sourceMappingURL=3076.648144dd.chunk.js.map

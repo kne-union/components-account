@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunk_components_account_0_3_0)?globalThis.webpackChunk_components_account_0_3_0:globalThis.webpackChunk_components_account_0_3_0=[]).push([[2954],{72954(o,e,n){n.r(e);var a=n(13050),c=n(58775);const t=(0,a.createWithRemoteLoader)({modules:["Layout@Page"]})(({remoteModules:o})=>{const[e]=o;return(0,c.jsx)(e,{noMargin:!0,noPadding:!0,children:"\u6211\u662f\u9996\u9875"})});n.d(e,["default",0,t])}}]);
+//# sourceMappingURL=2954.4c4aeab1.chunk.js.map

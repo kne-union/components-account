@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunk_components_account_0_3_0)?globalThis.webpackChunk_components_account_0_3_0:globalThis.webpackChunk_components_account_0_3_0=[]).push([[4719],{24719(o,e,n){n.r(e);var t=n(13050),c=n(58775);const a=(0,t.createWithRemoteLoader)({modules:["components-account:TenantSetting"]})(({remoteModules:o,...e})=>{const[n]=o;return(0,c.jsx)(n,{...e})});n.d(e,["default",0,a])}}]);
+//# sourceMappingURL=4719.b24e8a1a.chunk.js.map
