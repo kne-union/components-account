@@ -20,7 +20,8 @@
     "eject": "react-scripts eject",
     "init": "npm i --legacy-peer-deps && husky install",
     "create": "modules-dev-create",
-    "lint-staged": "lint-staged"
+    "lint-staged": "lint-staged",
+    "build:docs": "cross-env COMPONENTS_NAME=components-account MODULES_DEV_PUBLIC_URL=/components-account craco build"
   },
   "eslintConfig": {
     "extends": [
