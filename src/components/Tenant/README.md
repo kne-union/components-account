@@ -1,6 +1,4 @@
-
 # Tenant
-
 
 ### 概述
 
@@ -8,7 +6,6 @@
 
 
 ### 示例(全屏)
-
 
 #### 示例样式
 
@@ -36,7 +33,7 @@ const BaseExample = () => {
   return (
     <LoginOuterContainer className="outer">
       <Tenant
-        data={range(0, 20).map(key => ({ id: key, name: `测试公司${key + 1}` }))}
+        data={range(0, 20).map(key => ({ id: key, name: &#96;测试公司${key + 1}&#96; }))}
         onBack={() => {
           console.log('返回');
         }}
@@ -79,9 +76,7 @@ render(<BaseExample />);
 
 ```
 
-
 ### API
 
 |属性名|说明|类型|默认值|
 |  ---  | ---  | --- | --- |
-

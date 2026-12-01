@@ -1,6 +1,4 @@
-
 # Account
-
 
 ### 概述
 
@@ -42,7 +40,7 @@ const BaseExample = createWithRemoteLoader({
             },
             data: {
               code: 0,
-              data: range(0, 20).map(key => ({ id: key, name: `测试公司${key + 1}` }))
+              data: range(0, 20).map(key => ({ id: key, name: &#96;测试公司${key + 1}&#96; }))
             }
           };
         },
@@ -73,28 +71,28 @@ const BaseExample = createWithRemoteLoader({
         <Space>
           <Button
             onClick={() => {
-              navigate(`${baseUrl}/login`);
+              navigate(&#96;${baseUrl}/login&#96;);
             }}
           >
             登录页面
           </Button>
           <Button
             onClick={() => {
-              navigate(`${baseUrl}/forget`);
+              navigate(&#96;${baseUrl}/forget&#96;);
             }}
           >
             忘记密码
           </Button>
           <Button
             onClick={() => {
-              navigate(`${baseUrl}/modify/${encodeURIComponent('test@test.com')}`);
+              navigate(&#96;${baseUrl}/modify/${encodeURIComponent('test@test.com')}&#96;);
             }}
           >
             修改密码
           </Button>
           <Button
             onClick={() => {
-              navigate(`${baseUrl}/reset-password/:${encodeURIComponent('tokenxxxxxxxxxxxx')}`);
+              navigate(&#96;${baseUrl}/reset-password/:${encodeURIComponent('tokenxxxxxxxxxxxx')}&#96;);
             }}
           >
             重置密码
@@ -117,9 +115,7 @@ render(<BaseExample />);
 
 ```
 
-
 ### API
 
 |属性名|说明|类型|默认值|
 |  ---  | ---  | --- | --- |
-

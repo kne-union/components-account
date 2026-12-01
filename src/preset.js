@@ -63,7 +63,7 @@ const componentsCoreRemote = {
   // tpl: '{{url}}',
   url: 'https://uc.fatalent.cn',
   tpl: '{{url}}/packages/@kne-components/{{remote}}/{{version}}/build',
-  defaultVersion: '0.2.77'
+  defaultVersion: '0.7.13'
 };
 export const globalInit = async () => {
   fetchPreset({

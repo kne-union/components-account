@@ -23,9 +23,9 @@ const Layout = () => {
   );
 };
 
-const Account = ({ className, baseUrl, ...props }) => {
+const Account = ({ className, baseUrl = '/', ...props }) => {
   return (
-    <Provider value={{ baseUrl, ...props }}>
+    <Provider value={{ isTenant: false, openRegister: true, storeKeys: { token: 'X-User-Token' }, ...props, baseUrl }}>
       <div className={className}>
         <Routes>
           <Route element={<Layout />}>
@@ -40,15 +40,6 @@ const Account = ({ className, baseUrl, ...props }) => {
       </div>
     </Provider>
   );
-};
-
-Account.defaultProps = {
-  baseUrl: '/',
-  isTenant: false,
-  openRegister: true,
-  storeKeys: {
-    token: 'X-User-Token'
-  }
 };
 
 export const getToken = (tokenKey = 'X-User-Token') => {

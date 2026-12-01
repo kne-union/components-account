@@ -8,7 +8,7 @@ import { useBaseUrl } from '../../common/context';
 
 const ResetPassword = createWithRemoteLoader({
   modules: ['components-core:Intl@useIntl', 'components-core:Icon']
-})(({ remoteModules, baseUrl: baseUrlProp, render, ...props }) => {
+})(({ remoteModules, baseUrl: baseUrlProp, render = components => components, ...props }) => {
   const [useIntl, Icon] = remoteModules;
   const { formatMessage } = useIntl({ moduleName });
   const navigate = useNavigate();
@@ -48,10 +48,6 @@ const ResetPassword = createWithRemoteLoader({
     />
   );
 });
-
-ResetPassword.defaultProps = {
-  render: components => components
-};
 
 export default createWithRemoteLoader({
   modules: ['components-core:Intl@IntlProvider']

@@ -4,10 +4,15 @@ import useControlValue from '@kne/use-control-value';
 import { Space, Button, Divider } from 'antd';
 import classnames from 'classnames';
 
+const DEFAULT_LANGUAGE_LIST = [
+  { label: '中文', value: 'zh-CN' },
+  { label: 'EN', value: 'en-US' }
+];
+
 const Language = createWithRemoteLoader({
   modules: ['components-core:Icon']
-})(({ remoteModules, className, list, colorful, ...props }) => {
-  const [current, onChange] = useControlValue(props, {
+})(({ remoteModules, className, list = DEFAULT_LANGUAGE_LIST, colorful, defaultLocale = 'zh-CN', ...props }) => {
+  const [current, onChange] = useControlValue({ defaultLocale, ...props }, {
     defaultValue: 'defaultLocale',
     value: 'locale',
     onChange: 'onChange'
@@ -42,13 +47,5 @@ const Language = createWithRemoteLoader({
     </div>
   );
 });
-
-Language.defaultProps = {
-  defaultLocale: 'zh-CN',
-  list: [
-    { label: '中文', value: 'zh-CN' },
-    { label: 'EN', value: 'en-US' }
-  ]
-};
 
 export default Language;

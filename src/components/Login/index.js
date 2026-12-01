@@ -11,7 +11,7 @@ const LOGIN_REMEMBER_ACCOUNT = 'LOGIN_REMEMBER_ACCOUNT';
 
 const Login = createWithRemoteLoader({
   modules: ['component-core:FormInfo@formModule', 'components-core:Intl@useIntl']
-})(({ remoteModules, onSubmit, baseUrl: baseUrlProp, render }) => {
+})(({ remoteModules, onSubmit, baseUrl: baseUrlProp, render = components => components }) => {
   const [formModule, useIntl] = remoteModules;
   const { Form, Input, SubmitButton } = formModule;
   const baseUrl = useBaseUrl(baseUrlProp);
@@ -101,10 +101,6 @@ const Login = createWithRemoteLoader({
     titleComponent = title();
   return formOuter({ title: titleComponent, formInner: formInnerComponent, footer: footerComponent });
 });
-
-Login.defaultProps = {
-  render: components => components
-};
 
 export default createWithRemoteLoader({
   modules: ['components-core:Intl@IntlProvider']

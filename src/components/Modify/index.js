@@ -7,7 +7,7 @@ import importMessages, { moduleName } from '../../locale';
 
 const Modify = createWithRemoteLoader({
   modules: ['FormInfo@formModule', 'components-core:Intl@useIntl']
-})(({ remoteModules, email, isReset, onSubmit, className, render }) => {
+})(({ remoteModules, email, isReset, onSubmit, className, render = components => components }) => {
   const [formModule, useIntl] = remoteModules;
   const { Form, Input, SubmitButton } = formModule;
   const { formatMessage } = useIntl({ moduleName });
@@ -56,10 +56,6 @@ const Modify = createWithRemoteLoader({
     </div>
   );
 });
-
-Modify.defaultProps = {
-  render: components => components
-};
 
 export default createWithRemoteLoader({
   modules: ['components-core:Intl@IntlProvider']
